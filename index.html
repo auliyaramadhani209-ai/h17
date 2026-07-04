@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secret Birthday Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+
+    <audio id="bgMusic" loop>
+    <source src="riskitall.mpeg" type="audio/mpeg">
+  </audio>
+
+
+  <div class="floating-flowers">
+    <span>🌷</span><span>🌸</span><span>🩷</span><span>🌼</span><span>✨</span>
+    <span>🌷</span><span>🌸</span><span>🤍</span><span>🌹</span><span>✨</span>
+  </div>
+
+  <div class="login-card">
+    <div class="gift-icon">🎁</div>
+    <p class="mini-tag">a little birthday website just for you</p>
+    <h1>Secret Birthday Page</h1>
+    <p class="login-text">
+      Ada sesuatu yang manis di balik halaman ini.  
+      Masukkan password untuk membuka hadiah kecil penuh kenangan 🤍
+    </p>
+
+    <input type="password" id="passwordInput" placeholder="masukkan password..." />
+    <button onclick="checkPassword()">Open the Gift</button>
+    <p id="errorText" class="error-text"></p>
+
+    <div class="hint-box">
+      <span>💌 Hint:</span> pakai password yang kalian sepakati / nama panggilan / tanggal spesial
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
